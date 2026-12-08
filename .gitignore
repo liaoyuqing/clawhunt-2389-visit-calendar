@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.vite/
+coverage/
+
+# 订单资料与内部记录不入库
+REQUIREMENT.md
+REVIEW.md
+session-id.txt
+assets.json
+problem-detail.json
+tools/
+
+# 运行产物日志除证据目录外不入库
+*.log
+!docs/checks/*.log

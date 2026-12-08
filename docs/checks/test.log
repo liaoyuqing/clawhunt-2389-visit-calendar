@@ -1,0 +1,41 @@
+﻿
+ RUN  v2.1.3 .
+
+ ✓ src/__tests__/ac6-calendar-adapter.test.ts > 日历适配与时段吸附 > 空白点击吸附到 30 分钟刻度：14:10 落到 14:30，14:00 保持不动
+ ✓ src/__tests__/ac6-calendar-adapter.test.ts > 日历适配与时段吸附 > 营业时段外的点击被夹回 09:00 与 20:30
+ ✓ src/__tests__/ac6-calendar-adapter.test.ts > 日历适配与时段吸附 > 时长换算结束时刻，30 / 60 / 90 / 120 分钟都对得上
+ ✓ src/__tests__/ac6-calendar-adapter.test.ts > 日历适配与时段吸附 > 状态表覆盖 5 个状态，且每个状态都有文案与色值
+ ✓ src/__tests__/ac6-calendar-adapter.test.ts > 日历适配与时段吸附 > 一周数据里五种状态都出现过
+ ✓ src/__tests__/ac1-status-styles.test.tsx > AC1 周视图五态样式各不相同 > 五种状态渲染出的块按固定顺序带各自的 data-status
+ ✓ src/__tests__/ac1-status-styles.test.tsx > AC1 周视图五态样式各不相同 > 五个块的底色两两不同，文字色也两两不同
+ ✓ src/__tests__/ac1-status-styles.test.tsx > AC1 周视图五态样式各不相同 > 只有已取消的块带删除线，未到访与已完成都不带
+ ✓ src/__tests__/ac1-status-styles.test.tsx > AC1 周视图五态样式各不相同 > 样式表里任意两态的差异维度不少于 2，避免只换个文字色冒充不同样式
+ ✓ src/__tests__/ac1-status-styles.test.tsx > AC1 周视图五态样式各不相同 > 图例把五态的中文文案与色值同时暴露出来，供机器核对
+ ✓ src/__tests__/ac1-status-styles.test.tsx > AC1 周视图五态样式各不相同 > 日历事件映射为 5 条独立事件，已取消的事件同样保留在日历上
+ ✓ src/__tests__/ac3-summary.test.tsx > AC3 到访小结少于 20 字时无法提交结果登记 > 空白表单提交按钮禁用，输入 19 字仍禁用，补到 20 字才可用
+ ✓ src/__tests__/ac4-leads.test.tsx > AC4 新建预约的线索下拉只出现本人名下线索 > 打开抽屉只列出本人名下 6 条线索，同事的线索一条都不出现
+ ✓ src/__tests__/ac3-summary.test.tsx > AC3 到访小结少于 20 字时无法提交结果登记 > 20 字时提交会把完整小结交给接口，并回调已登记的预约
+ ✓ src/__tests__/ac3-summary.test.tsx > AC3 到访小结少于 20 字时无法提交结果登记 > 首尾空格不计入字数：18 字加空格仍然禁用
+ ✓ src/__tests__/ac3-summary.test.tsx > AC3 到访小结少于 20 字时无法提交结果登记 > emoji 与中文混排按字符计数：19 个 emoji 禁用，20 个可用
+ ✓ src/__tests__/ac3-summary.test.tsx > AC3 到访小结少于 20 字时无法提交结果登记 > 10 个 emoji 的 UTF-16 码元是 20，但按码点只算 10 字，提交仍被拒
+ ✓ src/__tests__/ac3-summary.test.tsx > AC3 到访小结少于 20 字时无法提交结果登记 > 20 个汉字刚好达标，计数 20/20 且提交带上原文
+ ✓ src/__tests__/ac4-leads.test.tsx > AC4 新建预约的线索下拉只出现本人名下线索 > 搜索请求固定带 ownerId=me，关键字再叠加也不放开数据范围
+ ✓ src/__tests__/ac3-summary.test.tsx > AC3 到访小结少于 20 字时无法提交结果登记 > 禁用状态下点击不会调用提交接口
+ ✓ src/__tests__/ac2-conflict.test.tsx > AC2 时段冲突时抽屉内提示且预约未被创建 > 409 冲突后提示冲突双方、抽屉保持打开、用户输入不丢、不自动重试 484ms
+ ✓ src/__tests__/ac4-leads.test.tsx > AC4 新建预约的线索下拉只出现本人名下线索 > 搜索同事的线索时结果为空并提示未找到本人名下线索
+ ✓ src/__tests__/ac4-leads.test.tsx > AC4 新建预约的线索下拉只出现本人名下线索 > 选中的线索必须是本人名下，创建请求里不会带上他人线索 id
+ ✓ src/__tests__/ac4-leads.test.tsx > AC4 新建预约的线索下拉只出现本人名下线索 > 数据层按 ownerId 过滤：不同顾问条数不同，响应里不含他人线索 id
+ ✓ src/__tests__/ac4-leads.test.tsx > AC4 新建预约的线索下拉只出现本人名下线索 > 关键字只在本人线索内匹配，搜同事的客户名返回空数组
+ ✓ src/__tests__/ac2-conflict.test.tsx > AC2 时段冲突时抽屉内提示且预约未被创建 > 改成空闲时段后再次提交才发第二次请求，成功创建并关闭抽屉
+ ✓ src/__tests__/ac2-conflict.test.tsx > AC2 时段冲突时抽屉内提示且预约未被创建 > 没有选择线索时不发创建请求，只给表单提示
+ ✓ src/__tests__/ac5-detail-actions.test.tsx > 预约详情抽屉的签到、改期与取消 > 待确认的预约可以签到，签到后状态交给上层刷新
+ ✓ src/__tests__/ac5-detail-actions.test.tsx > 预约详情抽屉的签到、改期与取消 > 已取消的预约不能再签到或改期
+ ✓ src/__tests__/ac5-detail-actions.test.tsx > 预约详情抽屉的签到、改期与取消 > 取消原因少于 2 个字时确认按钮禁用，填写后才调用取消接口
+ ✓ src/__tests__/ac5-detail-actions.test.tsx > 预约详情抽屉的签到、改期与取消 > 改期撞上已有预约时在面板内提示冲突，且不改动原预约
+ ✓ src/__tests__/ac5-detail-actions.test.tsx > 预约详情抽屉的签到、改期与取消 > 标记完成把当前预约交给结果登记抽屉
+
+ Test Files  6 passed (6)
+      Tests  32 passed (32)
+   Start at  22:17:45
+   Duration  27.10s (transform 13.06s, setup 2.42s, collect 26.08s, tests 2.77s, environment 6.56s, prepare 922ms)
+

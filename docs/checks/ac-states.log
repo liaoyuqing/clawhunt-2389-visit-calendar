@@ -1,0 +1,16 @@
+# AC | 状态项 | 期望值 | 实测值 | 证据文件
+AC1|scheduled 底色/文字色|五态两两不同|rgb(234, 241, 255) / rgb(29, 78, 216)|docs/screens/week.png
+AC1|checked_in 底色/文字色|五态两两不同|rgb(230, 247, 240) / rgb(4, 120, 87)|docs/screens/week.png
+AC1|completed 底色/文字色|五态两两不同|rgb(241, 242, 244) / rgb(107, 114, 128)|docs/screens/week.png
+AC1|no_show 底色/文字色|五态两两不同|rgb(253, 236, 236) / rgb(185, 28, 28)|docs/screens/week.png
+AC1|cancelled 底色/文字色|五态两两不同|rgb(247, 248, 250) / rgb(156, 163, 175)|docs/screens/week.png
+AC1|cancelled 删除线|line-through|line-through|docs/screens/week.png
+AC1|周视图预约块数量|>0|18|docs/screens/week.png
+AC1|日视图|同样按状态着色|已渲染 3 块|docs/screens/day.png
+AC2|冲突提示|抽屉内出现提示且列出冲突预约|时段冲突，预约未创建10:00-11:00 已安排「云岚智造」的参观请调整开始时间、时长或接待人后重新提交，本次未生成任何预约。|docs/screens/conflict.png
+AC2|冲突后抽屉状态|保持打开（不创建）|抽屉仍打开|docs/screens/conflict.png
+AC2|冲突前后日历条数|冲突前 13 条 = 冲突后 13 条|true|docs/screens/conflict.png
+AC3|小结计数|12/20|12/20|docs/screens/summary-validation.png
+AC3|不足 20 字时提交按钮|disabled|true|docs/screens/summary-validation.png
+AC3|字数提示|还需 8 字|还需 8 字才能提交|docs/screens/summary-validation.png
+AC3|补满 20 字后提交按钮|enabled|true|docs/screens/result-form.png
